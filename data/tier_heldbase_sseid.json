@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T04:06:35Z",
+    "generated_at": "2026-12-19T10:31:48Z",
     "prev_end": "2026-10-31",
     "curr_end": "2026-11-30",
     "prev_label": "Oct '26",
     "curr_label": "Nov '26",
-    "total": 61568,
+    "total": 61569,
     "cities": [
       "Agra",
       "Ahmedabad",
@@ -32750,11 +32750,11 @@
     {
       "sseid": "RSSEGJ3251",
       "city": "Ahmedabad",
-      "leads_prev": 0,
-      "orders_prev": 0,
-      "tier_prev": "Sticks",
-      "leads_curr": 1,
-      "orders_curr": 1,
+      "leads_prev": 1,
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
+      "leads_curr": 2,
+      "orders_curr": 2,
       "tier_curr": "Bronze"
     },
     {
@@ -160803,9 +160803,9 @@
       "leads_prev": 0,
       "orders_prev": 0,
       "tier_prev": "Sticks",
-      "leads_curr": 0,
-      "orders_curr": 0,
-      "tier_curr": "Sticks"
+      "leads_curr": 1,
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "RSSEMH23614",
@@ -169133,8 +169133,8 @@
       "leads_prev": 1,
       "orders_prev": 1,
       "tier_prev": "Bronze",
-      "leads_curr": 1,
-      "orders_curr": 1,
+      "leads_curr": 2,
+      "orders_curr": 2,
       "tier_curr": "Bronze"
     },
     {
@@ -189923,9 +189923,9 @@
       "leads_prev": 11,
       "orders_prev": 0,
       "tier_prev": "Stones",
-      "leads_curr": 12,
-      "orders_curr": 0,
-      "tier_curr": "Stones"
+      "leads_curr": 13,
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "RSSEMH27050",
@@ -211660,12 +211660,12 @@
     {
       "sseid": "RSSEMH29618",
       "city": "Kolhapur",
-      "leads_prev": 0,
-      "orders_prev": 0,
-      "tier_prev": "Sticks",
-      "leads_curr": 0,
-      "orders_curr": 0,
-      "tier_curr": "Sticks"
+      "leads_prev": 1,
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
+      "leads_curr": 1,
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "RSSEMH29619",
@@ -231820,11 +231820,11 @@
     {
       "sseid": "RSSEMH32372",
       "city": "Kolhapur",
-      "leads_prev": 0,
-      "orders_prev": 0,
-      "tier_prev": "Sticks",
-      "leads_curr": 4,
-      "orders_curr": 1,
+      "leads_prev": 1,
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
+      "leads_curr": 5,
+      "orders_curr": 2,
       "tier_curr": "Bronze"
     },
     {
@@ -269210,12 +269210,12 @@
     {
       "sseid": "RSSEMH6928",
       "city": "Nashik",
-      "leads_prev": 11,
-      "orders_prev": 5,
+      "leads_prev": 12,
+      "orders_prev": 6,
       "tier_prev": "Silver",
-      "leads_curr": 13,
-      "orders_curr": 6,
-      "tier_curr": "Silver"
+      "leads_curr": 14,
+      "orders_curr": 7,
+      "tier_curr": "Gold"
     },
     {
       "sseid": "RSSEMH6929",
@@ -322600,12 +322600,12 @@
     {
       "sseid": "RSSEMP13351",
       "city": "Bhopal",
-      "leads_prev": 0,
-      "orders_prev": 0,
-      "tier_prev": "Sticks",
-      "leads_curr": 0,
-      "orders_curr": 0,
-      "tier_curr": "Sticks"
+      "leads_prev": 1,
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
+      "leads_curr": 1,
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "RSSEMP13352",
@@ -327950,12 +327950,12 @@
     {
       "sseid": "RSSEMP14017",
       "city": "Bhopal",
-      "leads_prev": 0,
-      "orders_prev": 0,
-      "tier_prev": "Sticks",
-      "leads_curr": 0,
-      "orders_curr": 0,
-      "tier_curr": "Sticks"
+      "leads_prev": 1,
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
+      "leads_curr": 1,
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "RSSEMP14018",
@@ -331180,12 +331180,12 @@
     {
       "sseid": "RSSEMP14418",
       "city": "Bhopal",
-      "leads_prev": 0,
-      "orders_prev": 0,
-      "tier_prev": "Sticks",
-      "leads_curr": 0,
-      "orders_curr": 0,
-      "tier_curr": "Sticks"
+      "leads_prev": 1,
+      "orders_prev": 1,
+      "tier_prev": "Bronze",
+      "leads_curr": 1,
+      "orders_curr": 1,
+      "tier_curr": "Bronze"
     },
     {
       "sseid": "RSSEMP14419",
@@ -424908,6 +424908,16 @@
       "tier_curr": "Sticks"
     },
     {
+      "sseid": "RSSERJ3056",
+      "city": "Jaipur",
+      "leads_prev": 0,
+      "orders_prev": 0,
+      "tier_prev": "Sticks",
+      "leads_curr": 0,
+      "orders_curr": 0,
+      "tier_curr": "Sticks"
+    },
+    {
       "sseid": "RSSETL0659",
       "city": "Hyderabad",
       "leads_prev": 1,
@@ -438850,12 +438860,12 @@
     {
       "sseid": "RSSETL2431",
       "city": "Hyderabad",
-      "leads_prev": 2,
-      "orders_prev": 2,
-      "tier_prev": "Bronze",
-      "leads_curr": 2,
-      "orders_curr": 2,
-      "tier_curr": "Bronze"
+      "leads_prev": 3,
+      "orders_prev": 3,
+      "tier_prev": "Silver",
+      "leads_curr": 3,
+      "orders_curr": 3,
+      "tier_curr": "Silver"
     },
     {
       "sseid": "RSSETL2432",
@@ -572320,11 +572330,11 @@
     {
       "sseid": "SSE768",
       "city": "Bhopal",
-      "leads_prev": 7,
-      "orders_prev": 1,
+      "leads_prev": 8,
+      "orders_prev": 2,
       "tier_prev": "Bronze",
-      "leads_curr": 7,
-      "orders_curr": 1,
+      "leads_curr": 8,
+      "orders_curr": 2,
       "tier_curr": "Bronze"
     },
     {
@@ -597589,7 +597599,7 @@
     },
     {
       "sseid": "SSEMH1511",
-      "city": "Nagpur",
+      "city": "Aurangabad",
       "leads_prev": 6,
       "orders_prev": 1,
       "tier_prev": "Bronze",

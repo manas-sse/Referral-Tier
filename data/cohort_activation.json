@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T04:04:53Z",
+    "generated_at": "2026-12-19T10:29:38Z",
     "as_of_date": "2026-11-30",
     "cohorts": [
       "Q3 FY20-21",
@@ -16263,7 +16263,7 @@
       "city": "Aurangabad",
       "month": "2026-06",
       "tier": "Bronze",
-      "pop": 2,
+      "pop": 3,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -16443,7 +16443,7 @@
       "city": "Nagpur",
       "month": "2026-06",
       "tier": "Bronze",
-      "pop": 26,
+      "pop": 25,
       "act": 3,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -16993,7 +16993,7 @@
       "city": "Aurangabad",
       "month": "2026-07",
       "tier": "Bronze",
-      "pop": 2,
+      "pop": 3,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -17123,7 +17123,7 @@
       "city": "Nagpur",
       "month": "2026-07",
       "tier": "Bronze",
-      "pop": 26,
+      "pop": 25,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -17693,8 +17693,8 @@
       "city": "Aurangabad",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 2,
-      "act": 0,
+      "pop": 3,
+      "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
     },
@@ -17823,8 +17823,8 @@
       "city": "Nagpur",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 26,
-      "act": 1,
+      "pop": 25,
+      "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
     },
@@ -18383,7 +18383,7 @@
       "city": "Aurangabad",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 2,
+      "pop": 3,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -18513,7 +18513,7 @@
       "city": "Nagpur",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 27,
+      "pop": 26,
       "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -19093,7 +19093,7 @@
       "city": "Aurangabad",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 2,
+      "pop": 3,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -19223,7 +19223,7 @@
       "city": "Nagpur",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 27,
+      "pop": 26,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -19763,7 +19763,7 @@
       "city": "Aurangabad",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 2,
+      "pop": 3,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -19883,7 +19883,7 @@
       "city": "Nagpur",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 27,
+      "pop": 26,
       "act": 2,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -93093,7 +93093,7 @@
       "city": "Bhopal",
       "month": "2026-07",
       "tier": "Bronze",
-      "pop": 8,
+      "pop": 9,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Stones"
@@ -94103,7 +94103,7 @@
       "city": "Bhopal",
       "month": "2026-07",
       "tier": "Sticks",
-      "pop": 307,
+      "pop": 306,
       "act": 8,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -95033,7 +95033,7 @@
       "city": "Bhopal",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 82,
+      "pop": 83,
       "act": 6,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -96043,7 +96043,7 @@
       "city": "Bhopal",
       "month": "2026-08",
       "tier": "Sticks",
-      "pop": 299,
+      "pop": 298,
       "act": 9,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -96104,7 +96104,7 @@
       "month": "2026-08",
       "tier": "Sticks",
       "pop": 209,
-      "act": 8,
+      "act": 9,
       "repeat_act": 0,
       "prior_tier": "Sticks"
     },
@@ -96923,7 +96923,7 @@
       "city": "Bhopal",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 88,
+      "pop": 89,
       "act": 4,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -97083,7 +97083,7 @@
       "city": "Hyderabad",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 1,
+      "pop": 2,
       "act": 1,
       "repeat_act": 1,
       "prior_tier": "Sticks"
@@ -97893,8 +97893,8 @@
       "city": "Bhopal",
       "month": "2026-09",
       "tier": "Sticks",
-      "pop": 290,
-      "act": 12,
+      "pop": 289,
+      "act": 13,
       "repeat_act": 0,
       "prior_tier": "Sticks"
     },
@@ -97953,7 +97953,7 @@
       "city": "Hyderabad",
       "month": "2026-09",
       "tier": "Sticks",
-      "pop": 201,
+      "pop": 200,
       "act": 7,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -98773,7 +98773,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 94,
+      "pop": 95,
       "act": 8,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -98783,7 +98783,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 3,
+      "pop": 4,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -98893,8 +98893,8 @@
       "city": "Hyderabad",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 68,
-      "act": 3,
+      "pop": 69,
+      "act": 4,
       "repeat_act": 2,
       "prior_tier": "Bronze"
     },
@@ -99773,7 +99773,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Sticks",
-      "pop": 278,
+      "pop": 276,
       "act": 8,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -99833,8 +99833,8 @@
       "city": "Hyderabad",
       "month": "2026-10",
       "tier": "Sticks",
-      "pop": 194,
-      "act": 9,
+      "pop": 193,
+      "act": 8,
       "repeat_act": 0,
       "prior_tier": "Sticks"
     },
@@ -100623,7 +100623,7 @@
       "city": "Bhopal",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 97,
+      "pop": 99,
       "act": 5,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -100743,7 +100743,7 @@
       "city": "Hyderabad",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 2,
+      "pop": 1,
       "act": 0,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -101283,6 +101283,16 @@
       "city": "Hyderabad",
       "month": "2026-11",
       "tier": "Silver",
+      "pop": 1,
+      "act": 0,
+      "repeat_act": 0,
+      "prior_tier": "Bronze"
+    },
+    {
+      "cohort": "Q1 FY26-27",
+      "city": "Hyderabad",
+      "month": "2026-11",
+      "tier": "Silver",
       "pop": 7,
       "act": 2,
       "repeat_act": 0,
@@ -101523,7 +101533,7 @@
       "city": "Bhopal",
       "month": "2026-11",
       "tier": "Sticks",
-      "pop": 270,
+      "pop": 268,
       "act": 4,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -101704,7 +101714,7 @@
       "month": "2026-11",
       "tier": "Sticks",
       "pop": 793,
-      "act": 25,
+      "act": 26,
       "repeat_act": 0,
       "prior_tier": "Sticks"
     },
@@ -102383,7 +102393,7 @@
       "city": "Bhopal",
       "month": "2026-08",
       "tier": "Bronze",
-      "pop": 19,
+      "pop": 20,
       "act": 2,
       "repeat_act": 0,
       "prior_tier": "Bronze"
@@ -103103,7 +103113,7 @@
       "city": "Bhopal",
       "month": "2026-08",
       "tier": "Sticks",
-      "pop": 140,
+      "pop": 139,
       "act": 5,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -104003,7 +104013,7 @@
       "city": "Bhopal",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 40,
+      "pop": 41,
       "act": 4,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -104293,7 +104303,7 @@
       "city": "Kolhapur",
       "month": "2026-09",
       "tier": "Bronze",
-      "pop": 12,
+      "pop": 13,
       "act": 5,
       "repeat_act": 5,
       "prior_tier": "Sticks"
@@ -104803,7 +104813,7 @@
       "city": "Bhopal",
       "month": "2026-09",
       "tier": "Sticks",
-      "pop": 214,
+      "pop": 213,
       "act": 19,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -104893,7 +104903,7 @@
       "city": "Jaipur",
       "month": "2026-09",
       "tier": "Sticks",
-      "pop": 166,
+      "pop": 167,
       "act": 17,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -104923,7 +104933,7 @@
       "city": "Kolhapur",
       "month": "2026-09",
       "tier": "Sticks",
-      "pop": 107,
+      "pop": 106,
       "act": 8,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -105753,7 +105763,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 60,
+      "pop": 61,
       "act": 9,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -106103,7 +106113,7 @@
       "city": "Kolhapur",
       "month": "2026-10",
       "tier": "Bronze",
-      "pop": 28,
+      "pop": 29,
       "act": 2,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -106753,7 +106763,7 @@
       "city": "Bhopal",
       "month": "2026-10",
       "tier": "Sticks",
-      "pop": 260,
+      "pop": 259,
       "act": 19,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -106853,7 +106863,7 @@
       "city": "Jaipur",
       "month": "2026-10",
       "tier": "Sticks",
-      "pop": 242,
+      "pop": 243,
       "act": 21,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -106883,7 +106893,7 @@
       "city": "Kolhapur",
       "month": "2026-10",
       "tier": "Sticks",
-      "pop": 152,
+      "pop": 151,
       "act": 4,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -107783,7 +107793,7 @@
       "city": "Bhopal",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 65,
+      "pop": 66,
       "act": 10,
       "repeat_act": 2,
       "prior_tier": "Bronze"
@@ -108073,7 +108083,7 @@
       "city": "Kolhapur",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 37,
+      "pop": 38,
       "act": 4,
       "repeat_act": 1,
       "prior_tier": "Bronze"
@@ -108184,7 +108194,7 @@
       "month": "2026-11",
       "tier": "Bronze",
       "pop": 279,
-      "act": 38,
+      "act": 39,
       "repeat_act": 7,
       "prior_tier": "Bronze"
     },
@@ -108793,7 +108803,7 @@
       "city": "Bhopal",
       "month": "2026-11",
       "tier": "Sticks",
-      "pop": 241,
+      "pop": 240,
       "act": 12,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -108893,7 +108903,7 @@
       "city": "Jaipur",
       "month": "2026-11",
       "tier": "Sticks",
-      "pop": 221,
+      "pop": 222,
       "act": 13,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -108923,7 +108933,7 @@
       "city": "Kolhapur",
       "month": "2026-11",
       "tier": "Sticks",
-      "pop": 148,
+      "pop": 147,
       "act": 8,
       "repeat_act": 0,
       "prior_tier": "Sticks"
@@ -109683,8 +109693,8 @@
       "city": "Ahmedabad",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 8,
-      "act": 0,
+      "pop": 9,
+      "act": 1,
       "repeat_act": 0,
       "prior_tier": "Bronze"
     },
@@ -110133,9 +110143,9 @@
       "city": "Kolhapur",
       "month": "2026-11",
       "tier": "Bronze",
-      "pop": 5,
-      "act": 1,
-      "repeat_act": 1,
+      "pop": 6,
+      "act": 2,
+      "repeat_act": 2,
       "prior_tier": "Sticks"
     },
     {
@@ -110643,8 +110653,8 @@
       "city": "Ahmedabad",
       "month": "2026-11",
       "tier": "Sticks",
-      "pop": 68,
-      "act": 8,
+      "pop": 67,
+      "act": 7,
       "repeat_act": 0,
       "prior_tier": "Sticks"
     },
@@ -110833,8 +110843,8 @@
       "city": "Kolhapur",
       "month": "2026-11",
       "tier": "Sticks",
-      "pop": 56,
-      "act": 10,
+      "pop": 55,
+      "act": 9,
       "repeat_act": 0,
       "prior_tier": "Sticks"
     },
