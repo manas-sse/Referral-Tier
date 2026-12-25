@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T12:12:06Z",
+    "generated_at": "2026-12-25T02:56:08Z",
     "tiers": [
       "Platinum",
       "Gold",
@@ -19,7 +19,7 @@
     }
   },
   "mtd": {
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-25",
     "baseline_end_date": "2026-11-30",
     "baseline_label": "Nov '26",
     "held_base": {
@@ -36,9 +36,9 @@
         "Platinum": 18,
         "Gold": 133,
         "Silver": 1894,
-        "Bronze": 15054,
-        "Stones": 18426,
-        "Sticks": 29542
+        "Bronze": 15057,
+        "Stones": 18424,
+        "Sticks": 29541
       },
       "by_cluster_tier_prev": {
         "Vijayawada|Sticks": 43,
@@ -258,7 +258,7 @@
         "Bengaluru|Silver": 25,
         "Bengaluru|Gold": 2,
         "Pune|Bronze": 2278,
-        "Nagpur|Bronze": 3027,
+        "Nagpur|Bronze": 3028,
         "Pune|Sticks": 4053,
         "Pune|Stones": 1989,
         "Kolhapur|Bronze": 270,
@@ -266,7 +266,7 @@
         "Nagpur|Silver": 426,
         "Nashik|Bronze": 691,
         "Amravati|Bronze": 269,
-        "Nagpur|Stones": 2363,
+        "Nagpur|Stones": 2362,
         "Nashik|Sticks": 1480,
         "Kolhapur|Sticks": 444,
         "Aurangabad|Sticks": 700,
@@ -335,9 +335,9 @@
         "Jodhpur|Bronze": 3,
         "Jodhpur|Stones": 8,
         "Jodhpur|Sticks": 11,
-        "Hyderabad|Stones": 813,
+        "Hyderabad|Stones": 812,
         "Hyderabad|Sticks": 1130,
-        "Hyderabad|Bronze": 577,
+        "Hyderabad|Bronze": 578,
         "Hyderabad|Silver": 65,
         "Hyderabad|Gold": 3,
         "Chennai|Sticks": 725,
@@ -378,11 +378,11 @@
         "Agra|Sticks": 101,
         "Agra|Bronze": 48,
         "Varanasi|Sticks": 365,
-        "Bareilly|Sticks": 60,
+        "Bareilly|Sticks": 59,
         "Agra|Stones": 52,
         "Meerut|Stones": 51,
         "Meerut|Bronze": 28,
-        "Bareilly|Bronze": 25,
+        "Bareilly|Bronze": 26,
         "Varanasi|Bronze": 131,
         "Bareilly|Stones": 29,
         "Varanasi|Silver": 14,
@@ -405,13 +405,13 @@
         "Platinum": 0.01,
         "Gold": 0.03,
         "Silver": 0.35,
-        "Bronze": 1.11,
+        "Bronze": 1.12,
         "Stones": -0.28,
         "Sticks": -1.23
       }
     },
-    "leads_given": 4422,
-    "orders_given": 2155,
-    "new_to_base": 3274
+    "leads_given": 4444,
+    "orders_given": 2161,
+    "new_to_base": 3277
   }
 }
