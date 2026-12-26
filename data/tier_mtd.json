@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T12:00:19Z",
+    "generated_at": "2026-12-26T02:48:04Z",
     "tiers": [
       "Platinum",
       "Gold",
@@ -19,7 +19,7 @@
     }
   },
   "mtd": {
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "baseline_end_date": "2026-11-30",
     "baseline_label": "Nov '26",
     "held_base": {
@@ -34,11 +34,11 @@
       },
       "by_tier_curr": {
         "Platinum": 18,
-        "Gold": 133,
-        "Silver": 1896,
+        "Gold": 134,
+        "Silver": 1895,
         "Bronze": 15060,
-        "Stones": 18434,
-        "Sticks": 29526
+        "Stones": 18435,
+        "Sticks": 29525
       },
       "by_cluster_tier_prev": {
         "Vijayawada|Sticks": 43,
@@ -262,11 +262,11 @@
         "Pune|Sticks": 4052,
         "Pune|Stones": 1989,
         "Kolhapur|Bronze": 270,
-        "Nagpur|Sticks": 5899,
+        "Nagpur|Sticks": 5898,
         "Nagpur|Silver": 426,
         "Nashik|Bronze": 691,
         "Amravati|Bronze": 270,
-        "Nagpur|Stones": 2366,
+        "Nagpur|Stones": 2367,
         "Nashik|Sticks": 1480,
         "Kolhapur|Sticks": 444,
         "Aurangabad|Sticks": 699,
@@ -279,14 +279,14 @@
         "Amravati|Stones": 242,
         "Pune|Silver": 405,
         "Aurangabad|Silver": 56,
-        "Nashik|Silver": 105,
+        "Nashik|Silver": 104,
         "Pune|Gold": 32,
         "Amravati|Silver": 35,
         "Nashik|Platinum": 2,
         "Nagpur|Gold": 28,
         "Kolhapur|Gold": 5,
         "Pune|Platinum": 4,
-        "Nashik|Gold": 8,
+        "Nashik|Gold": 9,
         "Nagpur|Platinum": 5,
         "Jalgaon|Bronze": 43,
         "Jalgaon|Stones": 24,
@@ -403,15 +403,15 @@
       },
       "movement_pp": {
         "Platinum": 0.01,
-        "Gold": 0.03,
+        "Gold": 0.04,
         "Silver": 0.36,
         "Bronze": 1.12,
         "Stones": -0.26,
         "Sticks": -1.26
       }
     },
-    "leads_given": 4523,
-    "orders_given": 2171,
-    "new_to_base": 3363
+    "leads_given": 4551,
+    "orders_given": 2174,
+    "new_to_base": 3366
   }
 }
