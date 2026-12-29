@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T13:58:26Z",
+    "generated_at": "2026-12-29T04:34:15Z",
     "tiers": [
       "Platinum",
       "Gold",
@@ -19,7 +19,7 @@
     }
   },
   "mtd": {
-    "as_of_date": "2026-12-28",
+    "as_of_date": "2026-12-29",
     "baseline_end_date": "2026-11-30",
     "baseline_label": "Nov '26",
     "held_base": {
@@ -36,9 +36,9 @@
         "Platinum": 18,
         "Gold": 135,
         "Silver": 1905,
-        "Bronze": 15093,
-        "Stones": 18472,
-        "Sticks": 29444
+        "Bronze": 15097,
+        "Stones": 18473,
+        "Sticks": 29439
       },
       "by_cluster_tier_prev": {
         "Vijayawada|Sticks": 43,
@@ -258,21 +258,21 @@
         "Bengaluru|Silver": 25,
         "Bengaluru|Gold": 2,
         "Pune|Bronze": 2283,
-        "Nagpur|Bronze": 3034,
+        "Nagpur|Bronze": 3035,
         "Pune|Sticks": 4040,
         "Pune|Stones": 1994,
-        "Kolhapur|Bronze": 272,
-        "Nagpur|Sticks": 5885,
+        "Kolhapur|Bronze": 273,
+        "Nagpur|Sticks": 5883,
         "Nagpur|Silver": 429,
         "Nashik|Bronze": 692,
         "Amravati|Bronze": 269,
-        "Nagpur|Stones": 2372,
+        "Nagpur|Stones": 2373,
         "Nashik|Sticks": 1479,
-        "Kolhapur|Sticks": 441,
+        "Kolhapur|Sticks": 439,
         "Aurangabad|Sticks": 697,
         "Aurangabad|Stones": 419,
         "Amravati|Sticks": 519,
-        "Kolhapur|Stones": 195,
+        "Kolhapur|Stones": 196,
         "Aurangabad|Bronze": 368,
         "Kolhapur|Silver": 51,
         "Nashik|Stones": 695,
@@ -299,9 +299,9 @@
         "Solapur|Gold": 1,
         "Aurangabad|Gold": 1,
         "Kolhapur|Platinum": 1,
-        "Bhopal|Bronze": 1140,
+        "Bhopal|Bronze": 1141,
         "Bhopal|Sticks": 1660,
-        "Bhopal|Stones": 1936,
+        "Bhopal|Stones": 1935,
         "Jabalpur|Sticks": 1611,
         "Indore|Sticks": 1428,
         "Indore|Stones": 1478,
@@ -341,8 +341,8 @@
         "Hyderabad|Silver": 65,
         "Hyderabad|Gold": 3,
         "Chennai|Sticks": 720,
-        "Chennai|Bronze": 414,
-        "Chennai|Stones": 519,
+        "Chennai|Bronze": 415,
+        "Chennai|Stones": 518,
         "Chennai|Silver": 36,
         "Coimbatore|Sticks": 48,
         "Coimbatore|Stones": 67,
@@ -362,8 +362,8 @@
         "Madurai|Bronze": 1,
         "Madurai|Stones": 2,
         "Varanasi|Stones": 156,
-        "Lucknow|Sticks": 2045,
-        "Lucknow|Stones": 1393,
+        "Lucknow|Sticks": 2044,
+        "Lucknow|Stones": 1394,
         "Lucknow|Bronze": 948,
         "Kanpur|Sticks": 1246,
         "Noida|Stones": 302,
@@ -405,13 +405,13 @@
         "Platinum": 0.01,
         "Gold": 0.04,
         "Silver": 0.37,
-        "Bronze": 1.17,
-        "Stones": -0.21,
-        "Sticks": -1.38
+        "Bronze": 1.18,
+        "Stones": -0.2,
+        "Sticks": -1.39
       }
     },
-    "leads_given": 5045,
-    "orders_given": 2275,
-    "new_to_base": 3670
+    "leads_given": 5070,
+    "orders_given": 2283,
+    "new_to_base": 3673
   }
 }
